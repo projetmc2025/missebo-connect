@@ -1,2 +1,1 @@
-# missebo-connect
-Plateforme de e-commerce béninoise avec tontine, marchandage et live shopping
+# Missébo Connect\n\nPlateforme de e-commerce béninoise.
